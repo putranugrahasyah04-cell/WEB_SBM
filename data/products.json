@@ -1,0 +1,26 @@
+[
+    {
+        "id": "sate-ayam",
+        "name": "Sate Ayam",
+        "price": 25000,
+        "description": "Sate ayam dengan bumbu kacang khas Madura, disajikan hangat dengan lontong.",
+        "image": "assets/img/hero.jpg",
+        "extras": [
+            {"name": "Lontong", "price": 3000},
+            {"name": "Sambal Extra", "price": 2000},
+            {"name": "Bumbu Kacang Extra", "price": 3000}
+        ]
+    },
+    {
+        "id": "sate-kambing",
+        "name": "Sate Kambing",
+        "price": 35000,
+        "description": "Sate kambing empuk dengan aroma bakaran arang, cocok untuk pecinta daging kambing.",
+        "image": "assets/img/hero.jpg",
+        "extras": [
+            {"name": "Lontong", "price": 3000},
+            {"name": "Sambal Extra", "price": 2000},
+            {"name": "Bumbu Kacang Extra", "price": 3000}
+        ]
+    }
+]

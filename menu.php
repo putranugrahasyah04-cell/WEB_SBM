@@ -1,4 +1,3 @@
 <?php
-header("Location: index.php#menu");
-exit();
-?>
+header('Location: index.php#menu');
+exit;

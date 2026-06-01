@@ -1,15 +1,26 @@
 // LOADER
 window.addEventListener("load", () => {
-    document.querySelector(".loader").style.display = "none";
+    const loader = document.querySelector(".loader");
+    if (loader) loader.style.display = "none";
 });
+
+// FLASH AUTO HIDE
+setTimeout(() => {
+    document.querySelectorAll(".flash").forEach(el => {
+        el.style.opacity = "0";
+        setTimeout(() => el.remove(), 300);
+    });
+}, 4000);
 
 // MOBILE MENU
 const menuToggle = document.querySelector(".menu-toggle");
 const navLinks = document.querySelector(".nav-links");
 
-menuToggle.addEventListener("click", () => {
-    navLinks.classList.toggle("active");
-});
+if (menuToggle && navLinks) {
+    menuToggle.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+    });
+}
 
 // ANIMASI SCROLL
 const cards = document.querySelectorAll(
@@ -33,12 +44,8 @@ window.addEventListener("scroll", () => {
 // FLOATING WA EFFECT
 const floatingWA = document.querySelector(".floating-wa");
 
-window.addEventListener("scroll", function(){
-
-    if(window.scrollY > 100){
-        floatingWA.style.bottom = "25px";
-    } else {
-        floatingWA.style.bottom = "20px";
-    }
-
-});
+if (floatingWA) {
+    window.addEventListener("scroll", function () {
+        floatingWA.style.bottom = window.scrollY > 100 ? "25px" : "20px";
+    });
+}

@@ -1,0 +1,23 @@
+[
+    {
+        "id": "t1",
+        "name": "Syawal",
+        "role": "Walikota Jambi",
+        "text": "Sate terenak di Jambi, bumbunya sangat khas dan dagingnya empuk.",
+        "rating": 5
+    },
+    {
+        "id": "t2",
+        "name": "Zuher",
+        "role": "Bupati Kerinci",
+        "text": "Pelayanan cepat dan rasanya autentik seperti di Madura.",
+        "rating": 5
+    },
+    {
+        "id": "t3",
+        "name": "Arif",
+        "role": "Pelanggan Setia",
+        "text": "Tempat nyaman dan cocok untuk keluarga.",
+        "rating": 4
+    }
+]

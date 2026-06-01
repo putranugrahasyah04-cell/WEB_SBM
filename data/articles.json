@@ -1,1 +1,20 @@
-[]
+[
+    {
+        "title": "Rahasia Bumbu Kacang Khas Sate Madura",
+        "content": "Bumbu kacang khas Madura memiliki cita rasa gurih, manis, dan sedikit smoky yang membuat sate semakin lezat. Kombinasi kacang sangrai, kecap manis, dan rempah rahasia menjadi kunci kelezatan yang tak terlupakan.",
+        "image": "assets/img/hero.jpg",
+        "date": "12 Mei 2026"
+    },
+    {
+        "title": "Tips Membakar Sate Agar Tidak Gosong",
+        "content": "Teknik membakar sate yang tepat dapat menghasilkan aroma khas dan tekstur daging yang empuk. Gunakan api sedang, balik sate secara berkala, dan olesi bumbu kecap saat hampir matang.",
+        "image": "assets/img/hero.jpg",
+        "date": "15 Mei 2026"
+    },
+    {
+        "title": "Mengapa Sate Madura Sangat Populer?",
+        "content": "Sate Madura dikenal karena perpaduan bumbu autentik, kecap manis, dan aroma bakaran arang yang khas. Selain rasanya, tradisi kuliner ini juga menjadi bagian identitas masyarakat Madura.",
+        "image": "assets/img/hero.jpg",
+        "date": "20 Mei 2026"
+    }
+]
